@@ -1,0 +1,19 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#111;font-family:Inter,system-ui,Segoe UI,Roboto,Arial}
+#game{display:block;width:100vw;height:100vh}
+#hud{position:fixed;left:12px;top:12px;color:#fff;font-weight:600}
+#restart{margin-left:12px;padding:6px 10px}
+
+/* simple road styling via canvas background fallback */
+.road-center{background:linear-gradient(#333 0 0);}
+
+/* Overlay for game over */
+#overlay.hidden{display:none}
+#overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:40}
+#game-over{background:#fff;color:#111;padding:20px 28px;border-radius:10px;min-width:220px;text-align:center}
+#game-over h2{margin-bottom:8px}
+#final-score{font-weight:700;margin-bottom:12px}
+
+/* small visual improvements */
+#game{background:#2b2b2b}
+
